@@ -1,7 +1,7 @@
 interface:
-  display_name: "电影级剧情分镜大师"
-  short_description: "V1.4 · 精细化电影分镜，逐镜设计焦点、动态光影、材质与表演节奏，自动估时并标注时间码"
-  default_prompt: "请用 $cinematic-dialogue-prompt 保留原台词、场景与素材绑定，逐镜设计电影构图、焦点、动态光影和表演节奏，标明起止秒数，未指定时长时自动估算。"
+  display_name: "电影大师"
+  short_description: "V1.5 · 用日常描述创作电影剧照、首尾帧、分镜关键帧和视频提示词，附可替换的素材参考"
+  default_prompt: "请用 $cinematic-dialogue-prompt 根据我的描述和上下文编写电影级图片或视频提示词，保留原台词，并在末尾列出主要角色的形象参考和我指定的素材。"
   icon_small: "./assets/cinema.png"
   icon_large: "./assets/cinema.png"
   brand_color: "#146965"
