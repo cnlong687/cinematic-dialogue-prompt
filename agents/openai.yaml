@@ -1,6 +1,6 @@
 interface:
   display_name: "电影大师"
-  short_description: "V1.5 · 用日常描述创作电影剧照、首尾帧、分镜关键帧和视频提示词，附可替换的素材参考"
+  short_description: "V1.6 · 创作图片与视频分镜提示词，逐镜审核人物站位、朝向、动作衔接与时长"
   default_prompt: "请用 $cinematic-dialogue-prompt 根据我的描述和上下文编写电影级图片或视频提示词，保留原台词，并在末尾列出主要角色的形象参考和我指定的素材。"
   icon_small: "./assets/cinema.png"
   icon_large: "./assets/cinema.png"
